@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sewmina & Sewmini | Luxury Invitation</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="invitation-overlay">
+    <div class="overlay-content">
+        <div class="heart-container" onclick="openInvitation()">
+            <div class="heart-icon">❤️</div>
+            <p class="click-text">Touch to Open</p>
+        </div>
+    </div>
+</div>
+
+<div id="main-invitation" style="display:none;">
+   </div>
+
+    <div id="leaf-container"></div>
+
+    <main class="main-wrapper">
+        <div class="shiny-frame">
+           <div class="inner-content">
+        <p class="top-tag">THE CELEBRATION OF LOVE</p>
+        <h1 class="couple">Isuru & Nethmi</h1>
+           </div>
+        </div>
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content" data-aos="zoom-in" data-aos-duration="2000">
+                <p class="top-tag">THE CELEBRATION OF LOVE</p>
+                <h1 class="couple">Isuru <span class="and">&</span> Nethmi</h1>
+                  
+            </div>
+            
+        </section>
+        
+        <section class="family-and-photos">
+    <div class="family-container" data-aos="fade-up">
+        <h2 class="gold-title">With the Blessings of Parents</h2>
+        <div class="family-grid">
+            <div class="f-card">
+                <span class="f-label">Groom's Parents</span>
+                <h3>Mr. & Mrs. Perera</h3>
+            </div>
+            <div class="f-card">
+                <span class="f-label">Bride's Parents</span>
+                <h3>Mr. & Mrs. Silva</h3>
+            </div>
+        </div>
+    </div>
+     
+      <div class="photo-gallery">
+        <div class="polaroid" data-aos="fade-right">
+            <img src="C1.jpeg" alt="Isuru and Nethmi">
+            <div class="photo-cap">The Beginning</div>
+        </div>
+        <div class="polaroid" data-aos="fade-left">
+            <img src="C2.webp" alt="Together Forever">
+            <div class="photo-cap">Forever Yours</div>
+        </div>
+    </div>
+
+</section>
+
+        <section class="event-section" data-aos="fade-up">
+    <div class="luxury-card">
+        <div class="card-ornament">✿</div>
+        <h2 class="title-cinzel">The Ceremony</h2>
+        <div class="event-divider"></div>
+        <div class="event-details">
+            <p class="event-date">25 . 08 . 2026</p>
+            <p class="event-venue">Avendra Gardens, Negombo</p>
+        </div>
+        <a href="https://maps.app.goo.gl/SUnLbE2xG3b1Tt5p9 " class="btn-gold-glow">Get Directions</a>
+    </div>
+     <div class="timer-wrapper">
+                    <div class="t-box"><span id="days">00</span><p>Days</p></div>
+                    <div class="t-box"><span id="hours">00</span><p>Hours</p></div>
+                    <div class="t-box"><span id="mins">00</span><p>Mins</p></div>
+                </div>
+</section>
+       <section class="rsvp-section" data-aos="zoom-in">
+    <div class="luxury-card glass-form">
+        <h2 class="title-cinzel">RSVP</h2>
+        <p class="rsvp-deadline">Kindly respond by May 31st</p>
+        
+      <div class="custom-form">
+    <div class="input-group">
+        <input type="text" id="guest-name" placeholder="Enter Your Name" required>
+    </div>
+    
+    <div class="radio-group">
+        <label class="radio-container">
+            <input type="radio" name="attendance" value="Joyfully Accept" checked>
+            <span class="checkmark"></span> Joyfully Accept
+        </label>
+        <label class="radio-container">
+            <input type="radio" name="attendance" value="Regretfully Decline">
+            <span class="checkmark"></span> Regretfully Decline
+        </label>
+    </div>
+    
+    <button type="button" class="btn-submit" onclick="sendToWhatsApp()">Send My Reply</button>
+</div>
+         
+        </form>
+    </div>
+</section>
+
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

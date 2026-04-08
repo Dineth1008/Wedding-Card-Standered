@@ -1,0 +1,389 @@
+:root {
+    --gold: #d4af37;
+    --dark: #0a0a0a;
+}
+
+body,
+body {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), 
+                url('B4.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+}
+ html {
+    margin: 0; padding: 0; background-color: var(--dark);
+    color: white; font-family: 'Montserrat', sans-serif; overflow-x: hidden;
+}
+
+/* Background Image with Parallax & Overlay */
+.hero {
+    height: 100vh;
+    background : url(b3.jpg)  center center/cover;
+    background-attachment: fixed;
+    display: flex; justify-content: center; align-items: center;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.7), rgba(10,10,10,1));
+}
+
+.hero-content { position: relative; z-index: 5; text-align: center; }
+
+.couple {
+    font-family: 'Great Vibes', cursive; font-size: 5rem;
+    color: var(--gold); margin: 25px 0;
+    text-shadow: 2px 2px 15px rgba(212, 175, 55, 0.4);
+}
+
+.and { font-family: 'Cinzel Decorative'; font-size: 2rem; color: #fff; }
+
+/* Timer Style */
+.timer-wrapper { display: flex; gap: 20px; justify-content: center; margin-top: 30px; }
+.t-box { 
+    background: rgba(255, 255, 255, 0.05); border: 1px solid var(--gold);
+    padding: 15px; border-radius: 12px; min-width: 80px;
+    backdrop-filter: blur(5px);
+}
+.t-box span { font-size: 2rem; font-weight: 700; color: var(--gold); display: block; }
+
+/* Family Section */
+.family-section { padding: 100px 20px; text-align: center; background:url(B4.jpg); }
+.gold-title { font-family: 'Cinzel Decorative'; color: var(--gold); margin-bottom: 50px; }
+
+.family-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; }
+.f-card {
+    background: rgba(223, 181, 44, 0.249); padding: 40px; border-radius: 20px;
+    border: 1px solid rgba(212, 175, 55, 0.2); width: 300px;
+}
+.f-label { color: var(--gold); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; }
+
+/* Falling Petals */
+#leaf-container { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 10; }
+.petal { position: absolute; background: #fff5f7; border-radius: 150% 0 150% 0; opacity: 0.6; animation: fall linear infinite; }
+
+@keyframes fall {
+    0% { transform: translateY(-10vh) rotate(0deg); opacity: 0; }
+    10% { opacity: 0.8; }
+    100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+}
+
+.glass-card { background: rgba(255,255,255,0.05); padding: 50px; border-radius: 30px; backdrop-filter: blur(15px); border: 1px solid rgba(255,255,255,0.1); }
+.map-btn { display: inline-block; margin-top: 30px; padding: 15px 40px; background: var(--gold); color: black; border-radius: 50px; text-decoration: none; font-weight: 700; }
+
+/* Couple Photos & Family Section Styling */
+.family-and-photos {
+    padding: 100px 20px;
+    background: #0a0a0a;
+    text-align: center;
+}
+
+/* Photo Gallery Styling */
+.photo-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 80px;
+    flex-wrap: wrap; /* Mobile waladi eka yata eka enna */
+}
+
+.polaroid {
+    background: white;
+    padding: 15px 15px 40px 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    transform: rotate(-3deg);
+    transition: 0.5s;
+    width: 250px;
+}
+
+.polaroid:nth-child(2) {
+    transform: rotate(5deg); /* Deweni photo eka anik paththata rotate karanna */
+}
+
+.polaroid:hover {
+    transform: rotate(0deg) scale(1.05); /* Hover karaddi photo eka kelin wenawa */
+    z-index: 10;
+}
+
+.polaroid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.photo-cap {
+    font-family: 'Great Vibes', cursive;
+    color: #333;
+    font-size: 1.5rem;
+    margin-top: 15px;
+}
+
+/* Family Grid Styling */
+.family-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.gold-title {
+    font-family: 'Cinzel Decorative';
+    color: var(--gold);
+    margin-bottom: 40px;
+}
+
+.family-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.f-card {
+    background: rgba(212, 175, 55, 0.05);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    width: 300px;
+    transition: 0.3s;
+}
+
+.f-card:hover {
+    background: rgba(212, 175, 55, 0.1);
+    border: 1px solid var(--gold);
+}
+
+.f-label {
+    color: var(--gold);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.f-card h3 {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Event & RSVP Card Base */
+.luxury-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    padding: 50px 30px;
+    border-radius: 40px;
+    text-align: center;
+    max-width: 500px;
+    margin: 40px auto;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.title-cinzel {
+    font-family: 'Cinzel Decorative', serif;
+    color: #d4af37;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.event-divider {
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #d4af37, transparent);
+    margin: 20px auto;
+}
+
+/* Button with Glow Effect */
+.btn-gold-glow {
+    display: inline-block;
+    padding: 15px 40px;
+    background: linear-gradient(45deg, #bf953f, #fcf6ba, #b38728);
+    color: #000;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+    transition: 0.4s;
+}
+
+.btn-gold-glow:hover {
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.6);
+    transform: translateY(-3px);
+}
+
+/* Custom RSVP Form */
+.custom-form {
+    margin-top: 30px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    color: white;
+    margin-bottom: 20px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #d4af37;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Custom Radio Buttons */
+.radio-group {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+    font-size: 0.9rem;
+}
+
+.radio-container {
+    cursor: pointer;
+    position: relative;
+    padding-left: 25px;
+}
+
+.radio-container input { display: none; }
+
+.checkmark {
+    position: absolute;
+    left: 0; top: 2px;
+    height: 15px; width: 15px;
+    border: 1px solid #d4af37;
+    border-radius: 50%;
+}
+
+.radio-container input:checked ~ .checkmark {
+    background: #d4af37;
+    box-shadow: 0 0 10px #d4af37;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 15px;
+    border: 1.5px solid #d4af37;
+    background: transparent;
+    color: #d4af37;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.btn-submit:hover {
+    background: #d4af37;
+    color: #000;
+}
+.shiny-frame {
+    position: relative;
+    padding: 3px; /* Border eke thickness eka */
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    overflow: hidden; /* Shine eka eliyata yana eka nawaththanna */
+}
+
+/* Mehemai Animated Gold Shine eka hadanne */
+.shiny-frame::before {
+    content: '';
+    position: absolute;
+    width: 150%;
+    height: 150%;
+    /* Gold gradient eka - shine wenna ona patawal methana danna */
+    background: conic-gradient(
+        transparent, 
+        #bf953f, 
+        #fcf6ba, 
+        #b38728, 
+        transparent 30%
+    );
+    top: -25%;
+    left: -25%;
+    animation: rotate-gold 4s linear infinite;
+    z-index: 1;
+}
+
+/* Frame eka athule thiyena content eka wahanna */
+.inner-content {
+    position: relative;
+    background: #0a0a0a; /* Background image eka hari color eka hari methana thiyenna ona */
+    border-radius: 18px;
+    padding: 60px 40px;
+    z-index: 2;
+}
+
+/* Shine eka rotate karana animation eka */
+@keyframes rotate-gold {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+ /* Overlay Styling */
+#invitation-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: #0a0a0a; /* Main bg eka ekka match wenna */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* Okkotama udin thiyenna */
+    transition: 1s ease-in-out;
+}
+
+.heart-container {
+    text-align: center;
+    cursor: pointer;
+}
+
+.heart-icon {
+    font-size: 80px;
+    animation: heartbeat 1.5s infinite;
+    filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.5));
+}
+
+.click-text {
+    margin-top: 20px;
+    color: #d4af37;
+    font-family: 'Cinzel', serif;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+/* Heartbeat Animation */
+@keyframes heartbeat {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+/* Fade out effect */
+.fade-out {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.couple {
+    animation: float 3s ease-in-out infinite, glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px rgba(212, 175, 55, 0.2); }
+    to { text-shadow: 0 0 30px rgba(212, 175, 55, 0.6); }
+}
